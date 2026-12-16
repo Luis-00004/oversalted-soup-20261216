@@ -8,13 +8,13 @@ import os
 import sys
 
 ENTRY = """For a 2-litre soup pot (scale proportionally):
-1. Rinse 400g plain konjac (shirataki) sheets, ~1mm thin; cut into wide, easily lifted strips.
+1. Rinse well: 400g plain konjac (shirataki) sheets, ~1mm thin; cut into wide, easily lifted strips.
 2. Lower in; gentle simmer, never hard-boil, 8 minutes, stirring once.
 3. Lift strips out whole and discard; keep soup/vegetables.
 4. Rest 4 minutes, then taste: salt seeps back from vegetables; judge afterwards.
-5. Still too salty? Repeat with fresh 200g sheets, 5 minutes.
+5. Still far too salty? Repeat with fresh 200g sheets, 5 minutes.
 6. Finish with lemon juice and fresh herbs; no extra salt.
-Why it works: thin unsalted gel is a disposable salt sponge; salt diffuses fast through 1mm, and lifting sheets carries it out. Honest maths: 400g equilibrating with 2L cuts salt roughly one-sixth, enough for mild-to-moderate oversalting, not magic.
+Why it works: thin unsalted gel is a disposable salt sponge; salt diffuses fast through 1mm, and lifting sheets carries it out. Honest maths: 400g equilibrating with 2L cuts salt up to one-sixth, enough for mild-to-moderate oversalting, not magic.
 """
 
 
